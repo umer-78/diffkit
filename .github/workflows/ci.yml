@@ -18,7 +18,7 @@ jobs:
         # first cut of this used testing.B.Loop, which is Go 1.24 only: it built
         # on the newer toolchain in development and failed CI on 1.22. A module
         # that declares 1.22 has to build on 1.22.
-        go-version: ['1.22', '1.24']
+        go-version: ['1.22', stable]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-go@v5
